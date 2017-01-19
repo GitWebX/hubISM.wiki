@@ -10,7 +10,7 @@ This is an open source android project for Hackfest 2017 called "hubISM", which 
 5.Academic calender including all the vacations, exam dates & other important dates.
 6.Clubs - this featute consists of a brief introduction of every presently active club in IIT(ISM) Dhanbad with their logos (Further plan is to include posts made on their facebook page available at a single place will be known as "Club Feed").
 
-Steps for contributing to this project -
+Steps for contributing to this project (HTTPS Method) -
 
 1.Firstly, Download & install git onto the system.
 2.Next, Fork this repository to your GitHub account.
